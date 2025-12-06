@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -57,6 +61,30 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        element: {
+          alkali: "hsl(var(--alkali-metal))",
+          "alkali-bg": "hsl(var(--alkali-metal-bg))",
+          alkaline: "hsl(var(--alkaline-earth))",
+          "alkaline-bg": "hsl(var(--alkaline-earth-bg))",
+          transition: "hsl(var(--transition-metal))",
+          "transition-bg": "hsl(var(--transition-metal-bg))",
+          "post-transition": "hsl(var(--post-transition))",
+          "post-transition-bg": "hsl(var(--post-transition-bg))",
+          metalloid: "hsl(var(--metalloid))",
+          "metalloid-bg": "hsl(var(--metalloid-bg))",
+          nonmetal: "hsl(var(--nonmetal))",
+          "nonmetal-bg": "hsl(var(--nonmetal-bg))",
+          halogen: "hsl(var(--halogen))",
+          "halogen-bg": "hsl(var(--halogen-bg))",
+          noble: "hsl(var(--noble-gas))",
+          "noble-bg": "hsl(var(--noble-gas-bg))",
+          lanthanide: "hsl(var(--lanthanide))",
+          "lanthanide-bg": "hsl(var(--lanthanide-bg))",
+          actinide: "hsl(var(--actinide))",
+          "actinide-bg": "hsl(var(--actinide-bg))",
+          unknown: "hsl(var(--unknown))",
+          "unknown-bg": "hsl(var(--unknown-bg))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -65,20 +93,12 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
         },
       },
       animation: {
